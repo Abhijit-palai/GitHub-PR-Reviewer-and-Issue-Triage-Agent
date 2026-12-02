@@ -5,8 +5,6 @@ mcp>=1.9
 pydantic>=2
 python-dotenv>=1.0
 pytest>=8
+langchain-google-genai
 
-# Using OpenAI or Google instead of Anthropic? Install ONE of these too
-# and change MODEL_NAME in .env:
-# langchain-openai
-# langchain-google-genai
+
