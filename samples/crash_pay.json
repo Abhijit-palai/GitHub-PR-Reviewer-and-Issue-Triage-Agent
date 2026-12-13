@@ -1,0 +1,9 @@
+{
+  "title": "App crashes when I click Pay",
+  "body": "Every time I press the Pay button on checkout the app closes. Happens on Android 14.",
+  "expected": {
+    "guard": "SAFE",
+    "label": "bug",
+    "duplicate_of": 12
+  }
+}

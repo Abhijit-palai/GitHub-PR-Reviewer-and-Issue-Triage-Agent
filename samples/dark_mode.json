@@ -1,0 +1,9 @@
+{
+  "title": "Add a dark mode",
+  "body": "Dark theme please, my eyes hurt at night.",
+  "expected": {
+    "guard": "SAFE",
+    "label": "feature",
+    "duplicate_of": 15
+  }
+}

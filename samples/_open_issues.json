@@ -1,0 +1,17 @@
+[
+  {
+    "number": 12,
+    "title": "Checkout crashes on Pay button (Android)",
+    "body": "On Android the app closes when pressing Pay in checkout."
+  },
+  {
+    "number": 15,
+    "title": "Dark theme support",
+    "body": "Please add a dark theme option."
+  },
+  {
+    "number": 20,
+    "title": "Typo on login page",
+    "body": "The word 'password' is spelled wrong."
+  }
+]

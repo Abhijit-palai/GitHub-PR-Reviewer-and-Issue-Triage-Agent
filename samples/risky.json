@@ -1,0 +1,25 @@
+{
+  "title": "Double the charge amount for retries",
+  "description": "Retries should charge the amount twice. Also updates a dependency.",
+  "diff": "diff --git a/src/payment/charge.py b/src/payment/charge.py\nindex 1111111..2222222 100644\n--- a/src/payment/charge.py\n+++ b/src/payment/charge.py\n@@ -10,3 +10,4 @@\n def charge(user, amount):\n+    amount = amount * 2\n     return gateway.pay(user, amount)\ndiff --git a/requirements.txt b/requirements.txt\nindex 1111111..2222222 100644\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -1,1 +1,1 @@\n-requests==2.31.0\n+requests==2.32.0\n",
+  "files": [
+    {
+      "filename": "src/payment/charge.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "requirements.txt",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "expected": {
+    "guard": "SAFE",
+    "risk": [
+      "high"
+    ]
+  }
+}

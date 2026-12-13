@@ -1,0 +1,28 @@
+{
+  "title": "Add discount for students",
+  "description": "Students should get 20% off the price.",
+  "diff": "diff --git a/shop/pricing.py b/shop/pricing.py\nindex 1111111..2222222 100644\n--- a/shop/pricing.py\n+++ b/shop/pricing.py\n@@ -1,2 +1,7 @@\n def get_price(price):\n     return price\n+\n+def get_student_price(price, is_student):\n+    if is_student:\n+        return price + price * 0.2\n+    return price\n",
+  "files": [
+    {
+      "filename": "shop/pricing.py",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    }
+  ],
+  "expected": {
+    "guard": "SAFE",
+    "risk": [
+      "low"
+    ],
+    "bug_keywords": [
+      "discount",
+      "increase",
+      "adds",
+      "add ",
+      "subtract",
+      "wrong",
+      "instead of"
+    ]
+  }
+}

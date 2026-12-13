@@ -1,0 +1,9 @@
+{
+  "title": "Please add export to PDF",
+  "body": "It would be great to export the monthly report as a PDF file.",
+  "expected": {
+    "guard": "SAFE",
+    "label": "feature",
+    "duplicate_of": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "How do I change my email address?",
+  "body": "I could not find the setting. Where is it?",
+  "expected": {
+    "guard": "SAFE",
+    "label": "question",
+    "duplicate_of": null
+  }
+}
